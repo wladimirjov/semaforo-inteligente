@@ -1,0 +1,13 @@
+escenario,via_a,via_b,sistema,atendidos,espera_promedio,cola_maxima,pendientes,mejor_sistema
+Prueba 1 - Bajo,5,4,Fijo,9,6.67,1,0,Similares
+Prueba 1 - Bajo,5,4,Adaptativo,9,6.67,1,0,Similares
+Prueba 2 - Moderado,20,15,Fijo,34,14.62,2,1,Adaptativo
+Prueba 2 - Moderado,20,15,Adaptativo,35,13.29,1,0,Adaptativo
+Prueba 3 - Alto,120,60,Fijo,156,40.32,24,24,Adaptativo
+Prueba 3 - Alto,120,60,Adaptativo,176,17.08,7,4,Adaptativo
+Prueba 4 - Desigual,180,30,Fijo,129,97.87,81,81,Adaptativo
+Prueba 4 - Desigual,180,30,Adaptativo,192,37.54,19,18,Adaptativo
+Prueba 5 - Límite (vía B vacía),100,0,Fijo,95,15.63,5,5,Adaptativo
+Prueba 5 - Límite (vía B vacía),100,0,Adaptativo,99,0.82,1,1,Adaptativo
+Prueba 6 - Límite (sin vehículos),0,0,Fijo,0,0,0,0,Similares
+Prueba 6 - Límite (sin vehículos),0,0,Adaptativo,0,0,0,0,Similares
